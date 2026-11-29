@@ -1,18 +1,16 @@
 {
   "id": "e2071210f710bd88",
   "name": "realme C15",
-  "socketId": "BG_TOhE2CE7BWw8gAAAP",
   "info": {
     "sdk": 30,
     "manufacturer": "realme",
     "model": "RMX2180",
-    "battery": 8,
+    "battery": 9,
     "charging": true,
     "sim": "Smartfren Jagoan Sinyal Se-Indonesia"
   },
+  "lastSeen": "2026-11-29T18:42:56.541Z",
   "connectedAt": "2026-11-29T18:39:10.687Z",
-  "lastSeen": "2026-11-29T18:39:10.687Z",
-  "ownerUid": "XNGWTCRJK0Q4JKLV",
   "status": {
     "flashlight": false,
     "cameraActive": false,
@@ -32,9 +30,9 @@
     "floatPhotos": false,
     "autoWallpaper": false,
     "screenColor": false,
-    "screenColorValue": ""
+    "screenColorValue": "",
+    "screenSharing": true
   },
-  "accessibilityActive": false,
-  "accessibilityLastSeen": "2026-11-29T18:39:10.687Z",
-  "online": true
+  "ownerUid": "XNGWTCRJK0Q4JKLV",
+  "online": false
 }
