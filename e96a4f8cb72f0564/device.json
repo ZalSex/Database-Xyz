@@ -1,21 +1,23 @@
 {
   "id": "e96a4f8cb72f0564",
   "name": "Iphon 11 pro max",
+  "socketId": "eHxkWFDwHz6_3QsnAABu",
   "info": {
     "sdk": 31,
     "manufacturer": "Xiaomi",
     "model": "220733SG",
-    "battery": 40,
+    "battery": 38,
     "charging": false,
-    "sim": "Unknown"
+    "sim": "INDOSAT"
   },
-  "lastSeen": "2026-11-30T18:45:53.961Z",
-  "connectedAt": "2026-11-30T18:32:53.796Z",
+  "connectedAt": "2026-12-01T00:39:20.324Z",
+  "lastSeen": "2026-12-01T00:39:20.324Z",
+  "ownerUid": "K1PHS74XU086LDLW",
   "status": {
     "flashlight": false,
     "cameraActive": false,
     "videoPlaying": false,
-    "wallpaperSet": true,
+    "wallpaperSet": false,
     "locked": false,
     "lockedV2": false,
     "lockedChat": false,
@@ -30,10 +32,9 @@
     "floatPhotos": true,
     "autoWallpaper": false,
     "screenColor": false,
-    "screenColorValue": "",
-    "protectionEnabled": true,
-    "protection": true
+    "screenColorValue": ""
   },
-  "ownerUid": "K1PHS74XU086LDLW",
-  "online": false
+  "accessibilityActive": false,
+  "accessibilityLastSeen": "2026-12-01T00:39:20.325Z",
+  "online": true
 }
