@@ -1,19 +1,21 @@
 {
   "id": "d12ce7a56273f827",
   "name": "Infinix SMART 9 HD",
+  "socketId": "QxPrYBe_nUJb23wXAAIf",
   "info": {
     "sdk": 34,
     "manufacturer": "INFINIX",
     "model": "Infinix X6532C",
-    "battery": 20,
+    "battery": 19,
     "charging": false,
     "sim": "XL Axiata"
   },
-  "lastSeen": "2026-12-03T06:51:23.889Z",
-  "connectedAt": "2026-12-03T06:35:57.441Z",
+  "connectedAt": "2026-12-03T06:51:56.596Z",
+  "lastSeen": "2026-12-03T06:51:56.596Z",
+  "ownerUid": "9HF6BSD8NTB3RC49",
   "status": {
     "flashlight": false,
-    "cameraActive": true,
+    "cameraActive": false,
     "videoPlaying": false,
     "wallpaperSet": false,
     "locked": false,
@@ -30,10 +32,9 @@
     "floatPhotos": false,
     "autoWallpaper": false,
     "screenColor": false,
-    "screenColorValue": "",
-    "protectionEnabled": true,
-    "protection": true
+    "screenColorValue": ""
   },
-  "ownerUid": "9HF6BSD8NTB3RC49",
-  "online": false
+  "accessibilityActive": false,
+  "accessibilityLastSeen": "2026-12-03T06:51:56.596Z",
+  "online": true
 }
