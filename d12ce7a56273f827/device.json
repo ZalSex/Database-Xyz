@@ -1,6 +1,7 @@
 {
   "id": "d12ce7a56273f827",
   "name": "Infinix SMART 9 HD",
+  "socketId": "pn30EGciwfQzgw1mAAIn",
   "info": {
     "sdk": 34,
     "manufacturer": "INFINIX",
@@ -9,8 +10,9 @@
     "charging": false,
     "sim": "XL Axiata"
   },
-  "lastSeen": "2026-12-03T07:00:47.216Z",
-  "connectedAt": "2026-12-03T06:51:56.596Z",
+  "connectedAt": "2026-12-03T07:13:50.839Z",
+  "lastSeen": "2026-12-03T07:13:50.839Z",
+  "ownerUid": "9HF6BSD8NTB3RC49",
   "status": {
     "flashlight": false,
     "cameraActive": false,
@@ -30,10 +32,9 @@
     "floatPhotos": false,
     "autoWallpaper": false,
     "screenColor": false,
-    "screenColorValue": "",
-    "protectionEnabled": true,
-    "protection": true
+    "screenColorValue": ""
   },
-  "ownerUid": "9HF6BSD8NTB3RC49",
-  "online": false
+  "accessibilityActive": false,
+  "accessibilityLastSeen": "2026-12-03T07:13:50.839Z",
+  "online": true
 }
