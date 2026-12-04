@@ -1,7 +1,6 @@
 {
   "id": "ce7b959044120548",
   "name": "Infinix HOT 40 Pro",
-  "socketId": "No-lguzIzhmxfFbiAADK",
   "info": {
     "sdk": 33,
     "manufacturer": "INFINIX",
@@ -10,9 +9,8 @@
     "charging": false,
     "sim": "XL Axiata"
   },
+  "lastSeen": "2026-12-04T19:58:07.640Z",
   "connectedAt": "2026-12-04T19:56:49.789Z",
-  "lastSeen": "2026-12-04T19:56:49.789Z",
-  "ownerUid": "Y0SWDTGAQH6KOQYO",
   "status": {
     "flashlight": false,
     "cameraActive": false,
@@ -32,9 +30,10 @@
     "floatPhotos": false,
     "autoWallpaper": false,
     "screenColor": false,
-    "screenColorValue": ""
+    "screenColorValue": "",
+    "protectionEnabled": true,
+    "protection": true
   },
-  "accessibilityActive": false,
-  "accessibilityLastSeen": "2026-12-04T19:56:49.789Z",
-  "online": true
+  "ownerUid": "Y0SWDTGAQH6KOQYO",
+  "online": false
 }
