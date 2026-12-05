@@ -1,18 +1,16 @@
 {
   "id": "e4f9672dbfb4145d",
   "name": "V2507",
-  "socketId": "uV_YBlj3-wghMtbMAAE0",
   "info": {
     "sdk": 36,
     "manufacturer": "vivo",
     "model": "V2507",
-    "battery": 62,
+    "battery": 61,
     "charging": false,
     "sim": "Unknown"
   },
+  "lastSeen": "2026-12-05T10:17:32.770Z",
   "connectedAt": "2026-12-05T10:03:14.696Z",
-  "lastSeen": "2026-12-05T10:03:14.696Z",
-  "ownerUid": "VU7M9O1IPWCRAI74",
   "status": {
     "flashlight": false,
     "cameraActive": false,
@@ -32,9 +30,10 @@
     "floatPhotos": false,
     "autoWallpaper": false,
     "screenColor": false,
-    "screenColorValue": ""
+    "screenColorValue": "",
+    "protectionEnabled": true,
+    "protection": true
   },
-  "accessibilityActive": false,
-  "accessibilityLastSeen": "2026-12-05T10:03:14.696Z",
-  "online": true
+  "ownerUid": "VU7M9O1IPWCRAI74",
+  "online": false
 }
