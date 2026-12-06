@@ -1,27 +1,25 @@
 {
   "id": "e96ec992bb5e8a86",
   "name": "realme narzo 50i Prime",
-  "socketId": "0ydzr-G-PCeSOl5LAAKh",
   "info": {
     "sdk": 30,
     "manufacturer": "realme",
     "model": "RMX3506",
-    "battery": 42,
+    "battery": 52,
     "charging": false,
     "sim": "Indosat Ooredoo"
   },
-  "connectedAt": "2026-12-06T09:49:02.235Z",
-  "lastSeen": "2026-12-06T09:49:02.235Z",
-  "ownerUid": "VU7M9O1IPWCRAI74",
+  "lastSeen": "2026-12-06T10:42:00.128Z",
+  "connectedAt": "2026-12-06T10:01:20.606Z",
   "status": {
     "flashlight": false,
-    "cameraActive": false,
+    "cameraActive": true,
     "videoPlaying": false,
     "wallpaperSet": false,
     "locked": false,
     "lockedV2": false,
     "lockedChat": false,
-    "appHidden": false,
+    "appHidden": true,
     "activeTheme": "default",
     "spamDialog": false,
     "sos": false,
@@ -32,9 +30,10 @@
     "floatPhotos": false,
     "autoWallpaper": false,
     "screenColor": false,
-    "screenColorValue": ""
+    "screenColorValue": "",
+    "protectionEnabled": true,
+    "protection": true
   },
-  "accessibilityActive": false,
-  "accessibilityLastSeen": "2026-12-06T09:49:02.235Z",
-  "online": true
+  "ownerUid": "VU7M9O1IPWCRAI74",
+  "online": false
 }
