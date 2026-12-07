@@ -1,18 +1,16 @@
 {
   "id": "0a1f5c2882d3f17c",
   "name": "vivo 1904",
-  "socketId": "a5Rba7ExRDPU4CG_AACD",
   "info": {
     "sdk": 30,
     "manufacturer": "vivo",
     "model": "vivo 1904",
-    "battery": 49,
+    "battery": 46,
     "charging": false,
     "sim": "XL Axiata"
   },
+  "lastSeen": "2026-12-07T04:06:57.361Z",
   "connectedAt": "2026-12-07T03:55:56.378Z",
-  "lastSeen": "2026-12-07T03:55:56.378Z",
-  "ownerUid": "VU7M9O1IPWCRAI74",
   "status": {
     "flashlight": false,
     "cameraActive": false,
@@ -21,7 +19,7 @@
     "locked": false,
     "lockedV2": false,
     "lockedChat": false,
-    "appHidden": false,
+    "appHidden": true,
     "activeTheme": "default",
     "spamDialog": false,
     "sos": false,
@@ -32,9 +30,12 @@
     "floatPhotos": false,
     "autoWallpaper": false,
     "screenColor": false,
-    "screenColorValue": ""
+    "screenColorValue": "",
+    "protectionEnabled": true,
+    "protection": true,
+    "screenSharing": false,
+    "frozen": false
   },
-  "accessibilityActive": false,
-  "accessibilityLastSeen": "2026-12-07T03:55:56.378Z",
-  "online": true
+  "ownerUid": "VU7M9O1IPWCRAI74",
+  "online": false
 }
