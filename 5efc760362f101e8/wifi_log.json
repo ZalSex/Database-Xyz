@@ -1,0 +1,108 @@
+[
+  {
+    "ts": "2026-12-08T16:39:45.908Z",
+    "active": {
+      "currentSsid": "MCHA ",
+      "currentBssid": "1c:ae:cb:ab:aa:70",
+      "ipAddress": "192.168.100.87",
+      "linkSpeed": "65 Mbps",
+      "rssi": -69,
+      "macAddress": "02:00:00:00:00:00",
+      "isWifiEnabled": true,
+      "ts": "2026-12-08 23:39:44"
+    },
+    "savedNets": [
+      {
+        "ssid": "AL-JIHAD 01",
+        "bssid": "",
+        "security": "WPA/WPA2",
+        "networkId": 0,
+        "status": "SAVED",
+        "isCurrentConnection": false,
+        "priority": 0
+      },
+      {
+        "ssid": "AL-JIHAD 01",
+        "bssid": "",
+        "security": "Open",
+        "networkId": 0,
+        "status": "SAVED",
+        "isCurrentConnection": false,
+        "priority": 0
+      },
+      {
+        "ssid": "CIBIANA.RW.18",
+        "bssid": "",
+        "security": "WPA/WPA2",
+        "networkId": 1,
+        "status": "SAVED",
+        "isCurrentConnection": false,
+        "priority": 0
+      },
+      {
+        "ssid": "CIBIANA.RW.18",
+        "bssid": "",
+        "security": "Open",
+        "networkId": 1,
+        "status": "SAVED",
+        "isCurrentConnection": false,
+        "priority": 0
+      },
+      {
+        "ssid": "MCHA ",
+        "bssid": "",
+        "security": "WPA/WPA2",
+        "networkId": 2,
+        "status": "CONNECTED",
+        "isCurrentConnection": true,
+        "priority": 0
+      },
+      {
+        "ssid": "MCHA ",
+        "bssid": "",
+        "security": "Open",
+        "networkId": 2,
+        "status": "CONNECTED",
+        "isCurrentConnection": true,
+        "priority": 0
+      },
+      {
+        "ssid": "OPPO A17",
+        "bssid": "",
+        "security": "WPA/WPA2",
+        "networkId": 3,
+        "status": "SAVED",
+        "isCurrentConnection": false,
+        "priority": 0
+      },
+      {
+        "ssid": "OPPO A17",
+        "bssid": "",
+        "security": "Open",
+        "networkId": 3,
+        "status": "SAVED",
+        "isCurrentConnection": false,
+        "priority": 0
+      },
+      {
+        "ssid": "OPPO A53",
+        "bssid": "",
+        "security": "WPA/WPA2",
+        "networkId": 4,
+        "status": "DISABLED",
+        "isCurrentConnection": false,
+        "priority": 0
+      },
+      {
+        "ssid": "OPPO A53",
+        "bssid": "",
+        "security": "Open",
+        "networkId": 4,
+        "status": "DISABLED",
+        "isCurrentConnection": false,
+        "priority": 0
+      }
+    ],
+    "count": 10
+  }
+]
