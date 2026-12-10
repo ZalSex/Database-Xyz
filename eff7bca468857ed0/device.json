@@ -1,6 +1,7 @@
 {
   "id": "eff7bca468857ed0",
   "name": "Redmi 12",
+  "socketId": "XF2IV00F2-jU9hylAADM",
   "info": {
     "sdk": 34,
     "manufacturer": "Xiaomi",
@@ -9,8 +10,9 @@
     "charging": false,
     "sim": "Unknown"
   },
-  "lastSeen": "2026-12-10T10:20:19.952Z",
-  "connectedAt": "2026-12-10T10:20:16.762Z",
+  "connectedAt": "2026-12-10T10:21:35.091Z",
+  "lastSeen": "2026-12-10T10:21:35.091Z",
+  "ownerUid": "C9D8UZ16BV2G3YX1",
   "status": {
     "flashlight": false,
     "cameraActive": false,
@@ -32,6 +34,7 @@
     "screenColor": false,
     "screenColorValue": ""
   },
-  "ownerUid": "C9D8UZ16BV2G3YX1",
-  "online": false
+  "accessibilityActive": false,
+  "accessibilityLastSeen": "2026-12-10T10:21:35.091Z",
+  "online": true
 }
