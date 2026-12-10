@@ -1,16 +1,18 @@
 {
   "id": "e4e1929b367a29d1",
   "name": "POCO M4 Pro",
+  "socketId": "Q2nz23ZruBCZiERGAACM",
   "info": {
     "sdk": 33,
     "manufacturer": "Xiaomi",
     "model": "2201117PG",
-    "battery": 56,
+    "battery": 32,
     "charging": false,
     "sim": "3"
   },
-  "lastSeen": "2026-12-10T06:56:31.962Z",
-  "connectedAt": "2026-12-10T06:52:17.411Z",
+  "connectedAt": "2026-12-10T07:50:01.035Z",
+  "lastSeen": "2026-12-10T07:50:01.035Z",
+  "ownerUid": "C9D8UZ16BV2G3YX1",
   "status": {
     "flashlight": false,
     "cameraActive": false,
@@ -30,10 +32,9 @@
     "floatPhotos": false,
     "autoWallpaper": false,
     "screenColor": false,
-    "screenColorValue": "",
-    "protectionEnabled": true,
-    "protection": true
+    "screenColorValue": ""
   },
-  "ownerUid": "C9D8UZ16BV2G3YX1",
-  "online": false
+  "accessibilityActive": false,
+  "accessibilityLastSeen": "2026-12-10T07:50:01.036Z",
+  "online": true
 }
