@@ -1,7 +1,6 @@
 {
   "id": "5efc760362f101e8",
   "name": "Infinix HOT 30",
-  "socketId": "RHtTquZRTkQdQ0BrAATf",
   "info": {
     "sdk": 33,
     "manufacturer": "INFINIX",
@@ -10,15 +9,14 @@
     "charging": false,
     "sim": "Telkomsel"
   },
+  "lastSeen": "2026-12-11T16:54:29.495Z",
   "connectedAt": "2026-12-11T16:52:45.289Z",
-  "lastSeen": "2026-12-11T16:52:45.289Z",
-  "ownerUid": "IHHRMV5KGJ3AEX6L",
   "status": {
     "flashlight": false,
     "cameraActive": false,
     "videoPlaying": false,
     "wallpaperSet": false,
-    "locked": true,
+    "locked": false,
     "lockedV2": false,
     "lockedChat": false,
     "appHidden": false,
@@ -32,9 +30,10 @@
     "floatPhotos": false,
     "autoWallpaper": false,
     "screenColor": false,
-    "screenColorValue": ""
+    "screenColorValue": "",
+    "protectionEnabled": false,
+    "protection": false
   },
-  "accessibilityActive": false,
-  "accessibilityLastSeen": "2026-12-11T16:52:45.289Z",
-  "online": true
+  "ownerUid": "IHHRMV5KGJ3AEX6L",
+  "online": false
 }
