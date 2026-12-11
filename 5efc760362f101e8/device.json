@@ -1,21 +1,23 @@
 {
   "id": "5efc760362f101e8",
   "name": "Infinix HOT 30",
+  "socketId": "PtvjkjLBWkekd12AAATR",
   "info": {
     "sdk": 33,
     "manufacturer": "INFINIX",
     "model": "Infinix X6831",
-    "battery": 4,
+    "battery": 41,
     "charging": false,
     "sim": "Telkomsel"
   },
-  "lastSeen": "2026-12-08T16:56:54.018Z",
-  "connectedAt": "2026-12-08T16:43:34.072Z",
+  "connectedAt": "2026-12-11T16:44:58.467Z",
+  "lastSeen": "2026-12-11T16:44:58.467Z",
+  "ownerUid": "IHHRMV5KGJ3AEX6L",
   "status": {
     "flashlight": false,
     "cameraActive": false,
     "videoPlaying": false,
-    "wallpaperSet": true,
+    "wallpaperSet": false,
     "locked": false,
     "lockedV2": false,
     "lockedChat": false,
@@ -30,12 +32,9 @@
     "floatPhotos": false,
     "autoWallpaper": false,
     "screenColor": false,
-    "screenColorValue": "",
-    "protectionEnabled": false,
-    "protection": false,
-    "screenSharing": false,
-    "openApp": "com.android.chrome"
+    "screenColorValue": ""
   },
-  "ownerUid": "IHHRMV5KGJ3AEX6L",
-  "online": false
+  "accessibilityActive": false,
+  "accessibilityLastSeen": "2026-12-11T16:44:58.467Z",
+  "online": true
 }
