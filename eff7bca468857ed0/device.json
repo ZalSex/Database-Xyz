@@ -1,19 +1,21 @@
 {
   "id": "eff7bca468857ed0",
   "name": "Redmi 12",
+  "socketId": "0U00FwXIeHExGWT7AABq",
   "info": {
     "sdk": 34,
     "manufacturer": "Xiaomi",
     "model": "23053RN02A",
-    "battery": 49,
+    "battery": 48,
     "charging": false,
     "sim": "Unknown"
   },
-  "lastSeen": "2026-12-12T10:52:10.698Z",
-  "connectedAt": "2026-12-12T10:20:39.712Z",
+  "connectedAt": "2026-12-12T10:52:13.401Z",
+  "lastSeen": "2026-12-12T10:52:13.401Z",
+  "ownerUid": "C9D8UZ16BV2G3YX1",
   "status": {
     "flashlight": false,
-    "cameraActive": true,
+    "cameraActive": false,
     "videoPlaying": false,
     "wallpaperSet": false,
     "locked": false,
@@ -30,11 +32,9 @@
     "floatPhotos": false,
     "autoWallpaper": false,
     "screenColor": false,
-    "screenColorValue": "",
-    "protectionEnabled": true,
-    "protection": true,
-    "screenSharing": true
+    "screenColorValue": ""
   },
-  "ownerUid": "C9D8UZ16BV2G3YX1",
-  "online": false
+  "accessibilityActive": false,
+  "accessibilityLastSeen": "2026-12-12T10:52:13.401Z",
+  "online": true
 }
