@@ -1,18 +1,16 @@
 {
   "id": "690219a35c4f6f86",
   "name": "Y35",
-  "socketId": "l1WVY5gbOSnESuBqAAAf",
   "info": {
     "sdk": 27,
     "manufacturer": "vivo Y35",
     "model": "vivo Y35",
-    "battery": 4,
+    "battery": 3,
     "charging": false,
     "sim": "Unknown"
   },
+  "lastSeen": "2026-12-12T09:27:24.305Z",
   "connectedAt": "2026-12-12T09:04:40.935Z",
-  "lastSeen": "2026-12-12T09:04:40.935Z",
-  "ownerUid": "9HF6BSD8NTB3RC49",
   "status": {
     "flashlight": false,
     "cameraActive": false,
@@ -34,7 +32,6 @@
     "screenColor": false,
     "screenColorValue": ""
   },
-  "accessibilityActive": false,
-  "accessibilityLastSeen": "2026-12-12T09:04:40.935Z",
-  "online": true
+  "ownerUid": "9HF6BSD8NTB3RC49",
+  "online": false
 }
