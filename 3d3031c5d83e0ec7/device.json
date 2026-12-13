@@ -1,16 +1,18 @@
 {
   "id": "3d3031c5d83e0ec7",
   "name": "OPPO A18",
+  "socketId": "2UkkHI2KYHR3zHHGAABz",
   "info": {
     "sdk": 35,
     "manufacturer": "OPPO",
     "model": "CPH2591",
-    "battery": 31,
+    "battery": 51,
     "charging": true,
     "sim": "No SIM"
   },
-  "lastSeen": "2026-12-13T09:21:42.213Z",
-  "connectedAt": "2026-12-13T09:18:47.004Z",
+  "connectedAt": "2026-12-13T09:44:16.115Z",
+  "lastSeen": "2026-12-13T09:44:16.115Z",
+  "ownerUid": "AGVO0LS2GRM9ORFQ",
   "status": {
     "flashlight": false,
     "cameraActive": false,
@@ -32,6 +34,7 @@
     "screenColor": false,
     "screenColorValue": ""
   },
-  "ownerUid": "AGVO0LS2GRM9ORFQ",
-  "online": false
+  "accessibilityActive": false,
+  "accessibilityLastSeen": "2026-12-13T09:44:16.115Z",
+  "online": true
 }
