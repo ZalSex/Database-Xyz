@@ -1,7 +1,6 @@
 {
   "id": "3d3031c5d83e0ec7",
   "name": "OPPO A18",
-  "socketId": "4okVXHu2CDEEXKUhAABD",
   "info": {
     "sdk": 35,
     "manufacturer": "OPPO",
@@ -10,9 +9,8 @@
     "charging": false,
     "sim": "No SIM"
   },
+  "lastSeen": "2026-12-13T02:04:36.684Z",
   "connectedAt": "2026-12-13T02:04:33.105Z",
-  "lastSeen": "2026-12-13T02:04:33.105Z",
-  "ownerUid": "AGVO0LS2GRM9ORFQ",
   "status": {
     "flashlight": false,
     "cameraActive": false,
@@ -32,9 +30,12 @@
     "floatPhotos": false,
     "autoWallpaper": false,
     "screenColor": false,
-    "screenColorValue": ""
+    "screenColorValue": "",
+    "volume_media": 0,
+    "volume_notif": 0,
+    "volume_alarm": 0,
+    "volume_call": 0
   },
-  "accessibilityActive": false,
-  "accessibilityLastSeen": "2026-12-13T02:04:33.105Z",
-  "online": true
+  "ownerUid": "AGVO0LS2GRM9ORFQ",
+  "online": false
 }
