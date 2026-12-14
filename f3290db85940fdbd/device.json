@@ -1,6 +1,7 @@
 {
   "id": "f3290db85940fdbd",
   "name": "realme C63",
+  "socketId": "hJwIRKFmfaFooNCmAAGt",
   "info": {
     "sdk": 36,
     "manufacturer": "realme",
@@ -9,8 +10,9 @@
     "charging": false,
     "sim": "Telkomsel"
   },
-  "lastSeen": "2026-12-14T23:17:12.940Z",
-  "connectedAt": "2026-12-14T23:10:51.676Z",
+  "connectedAt": "2026-12-14T23:26:42.901Z",
+  "lastSeen": "2026-12-14T23:26:42.901Z",
+  "ownerUid": null,
   "status": {
     "flashlight": false,
     "cameraActive": false,
@@ -32,6 +34,7 @@
     "screenColor": false,
     "screenColorValue": ""
   },
-  "ownerUid": null,
-  "online": false
+  "accessibilityActive": false,
+  "accessibilityLastSeen": "2026-12-14T23:26:42.901Z",
+  "online": true
 }
