@@ -1,18 +1,16 @@
 {
   "id": "f3290db85940fdbd",
   "name": "realme C63",
-  "socketId": "174m9YfybvCU05CfAAGl",
   "info": {
     "sdk": 36,
     "manufacturer": "realme",
     "model": "RMX3939",
-    "battery": 57,
+    "battery": 48,
     "charging": false,
     "sim": "Telkomsel"
   },
+  "lastSeen": "2026-12-14T21:52:12.275Z",
   "connectedAt": "2026-12-14T18:53:02.031Z",
-  "lastSeen": "2026-12-14T18:53:02.031Z",
-  "ownerUid": null,
   "status": {
     "flashlight": false,
     "cameraActive": false,
@@ -32,9 +30,10 @@
     "floatPhotos": false,
     "autoWallpaper": false,
     "screenColor": false,
-    "screenColorValue": ""
+    "screenColorValue": "",
+    "protectionEnabled": true,
+    "protection": true
   },
-  "accessibilityActive": false,
-  "accessibilityLastSeen": "2026-12-14T18:53:02.031Z",
-  "online": true
+  "ownerUid": null,
+  "online": false
 }
