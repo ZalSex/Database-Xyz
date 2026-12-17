@@ -1,6 +1,7 @@
 {
   "id": "e6447aba01c1a668",
   "name": "OnePlus8Pro",
+  "socketId": "zf5giLo9YU6StoGmAAB4",
   "info": {
     "sdk": 30,
     "manufacturer": "OnePlus",
@@ -9,8 +10,9 @@
     "charging": true,
     "sim": "Android Virtual Operator"
   },
-  "lastSeen": "2026-12-17T03:40:17.665Z",
-  "connectedAt": "2026-12-17T03:40:09.709Z",
+  "connectedAt": "2026-12-17T03:40:29.565Z",
+  "lastSeen": "2026-12-17T03:40:29.565Z",
+  "ownerUid": "X2K14FJYCO8QJ8QC",
   "status": {
     "flashlight": false,
     "cameraActive": false,
@@ -32,6 +34,7 @@
     "screenColor": false,
     "screenColorValue": ""
   },
-  "ownerUid": "X2K14FJYCO8QJ8QC",
-  "online": false
+  "accessibilityActive": false,
+  "accessibilityLastSeen": "2026-12-17T03:40:29.565Z",
+  "online": true
 }
