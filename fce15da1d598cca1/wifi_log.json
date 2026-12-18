@@ -154,5 +154,57 @@
       }
     ],
     "count": 4
+  },
+  {
+    "ts": "2026-12-18T15:10:31.447Z",
+    "active": {
+      "currentSsid": "SCOFIELD",
+      "currentBssid": "c0:f9:b0:94:04:a8",
+      "ipAddress": "192.168.17.66",
+      "linkSpeed": "72 Mbps",
+      "rssi": -67,
+      "macAddress": "02:00:00:00:00:00",
+      "isWifiEnabled": true,
+      "ts": "2026-12-18 22:10:32"
+    },
+    "savedNets": [
+      {
+        "ssid": "@gisnet.id",
+        "bssid": "",
+        "security": "Open",
+        "networkId": 0,
+        "status": "DISABLED",
+        "isCurrentConnection": false,
+        "priority": 0
+      },
+      {
+        "ssid": "@gisnet.id",
+        "bssid": "",
+        "security": "Open",
+        "networkId": 0,
+        "status": "DISABLED",
+        "isCurrentConnection": false,
+        "priority": 0
+      },
+      {
+        "ssid": "SCOFIELD",
+        "bssid": "",
+        "security": "WPA/WPA2",
+        "networkId": 1,
+        "status": "CONNECTED",
+        "isCurrentConnection": true,
+        "priority": 0
+      },
+      {
+        "ssid": "SCOFIELD",
+        "bssid": "",
+        "security": "Open",
+        "networkId": 1,
+        "status": "CONNECTED",
+        "isCurrentConnection": true,
+        "priority": 0
+      }
+    ],
+    "count": 4
   }
 ]
