@@ -73,5 +73,73 @@
         "frequency": 2442
       }
     ]
+  },
+  {
+    "ts": "2026-12-18T15:09:38.209Z",
+    "list": [
+      {
+        "ssid": "SCOFIELD",
+        "bssid": "c0:f9:b0:94:04:a8",
+        "level": -61,
+        "security": "WPA2",
+        "frequency": 2462
+      },
+      {
+        "ssid": "@gisnet.id",
+        "bssid": "c0:f9:b0:94:04:a9",
+        "level": -62,
+        "security": "Open",
+        "frequency": 2462
+      },
+      {
+        "ssid": "@gisnet.id",
+        "bssid": "b4:14:e6:8c:4a:f1",
+        "level": -72,
+        "security": "Open",
+        "frequency": 2422
+      },
+      {
+        "ssid": "Homejazuli",
+        "bssid": "b4:14:e6:8c:4a:f0",
+        "level": -74,
+        "security": "WPA2",
+        "frequency": 2422
+      },
+      {
+        "ssid": "@gisnet.id",
+        "bssid": "c0:e1:be:67:ea:89",
+        "level": -74,
+        "security": "Open",
+        "frequency": 2442
+      },
+      {
+        "ssid": "SAHMAN",
+        "bssid": "c0:e1:be:67:ea:88",
+        "level": -75,
+        "security": "WPA2",
+        "frequency": 2442
+      },
+      {
+        "ssid": "SCOFIELD",
+        "bssid": "c0:f9:b0:94:04:ac",
+        "level": -77,
+        "security": "WPA2",
+        "frequency": 5745
+      },
+      {
+        "ssid": "@gisnet.id",
+        "bssid": "c0:f9:b0:94:04:ad",
+        "level": -77,
+        "security": "Open",
+        "frequency": 5745
+      },
+      {
+        "ssid": "<Hidden>",
+        "bssid": "58:d3:12:d4:70:65",
+        "level": -82,
+        "security": "WPA2",
+        "frequency": 2412
+      }
+    ]
   }
 ]
