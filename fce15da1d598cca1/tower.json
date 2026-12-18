@@ -1,0 +1,42 @@
+[
+  {
+    "ts": "2026-12-18T07:12:25.599Z",
+    "towers": {
+      "operator": "",
+      "simOp": "",
+      "netType": "Unknown",
+      "cells": [
+        {
+          "type": "GSM",
+          "mcc": "510",
+          "mnc": "11",
+          "cid": 28804,
+          "lac": 17002,
+          "arfcn": 521,
+          "dbm": -83,
+          "registered": false
+        },
+        {
+          "type": "GSM",
+          "mcc": "510",
+          "mnc": "11",
+          "cid": 28805,
+          "lac": 17002,
+          "arfcn": 519,
+          "dbm": -93,
+          "registered": false
+        },
+        {
+          "type": "GSM",
+          "mcc": "510",
+          "mnc": "11",
+          "cid": 32985,
+          "lac": 17002,
+          "arfcn": 517,
+          "dbm": -105,
+          "registered": false
+        }
+      ]
+    }
+  }
+]
