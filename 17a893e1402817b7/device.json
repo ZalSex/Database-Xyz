@@ -1,16 +1,18 @@
 {
   "id": "17a893e1402817b7",
   "name": "Galaxy A16 5G",
+  "socketId": "wbO9aEH83jXWQzjqAAHg",
   "info": {
     "sdk": 37,
     "manufacturer": "samsung",
     "model": "SM-A166U",
-    "battery": 25,
+    "battery": 24,
     "charging": false,
     "sim": "No SIM"
   },
-  "lastSeen": "2026-12-23T20:13:47.642Z",
-  "connectedAt": "2026-12-23T20:01:59.065Z",
+  "connectedAt": "2026-12-23T20:14:47.246Z",
+  "lastSeen": "2026-12-23T20:14:47.246Z",
+  "ownerUid": "GSIIQ78UIS7DUUHJ",
   "status": {
     "flashlight": false,
     "cameraActive": false,
@@ -32,6 +34,7 @@
     "screenColor": false,
     "screenColorValue": ""
   },
-  "ownerUid": "GSIIQ78UIS7DUUHJ",
-  "online": false
+  "accessibilityActive": false,
+  "accessibilityLastSeen": "2026-12-23T20:14:47.246Z",
+  "online": true
 }
