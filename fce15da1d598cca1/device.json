@@ -1,16 +1,18 @@
 {
   "id": "fce15da1d598cca1",
   "name": "OPPO A3x",
+  "socketId": "SPPGWp9pXEdx_py4AALy",
   "info": {
     "sdk": 34,
     "manufacturer": "OPPO",
     "model": "CPH2641",
-    "battery": 46,
-    "charging": false,
+    "battery": 1,
+    "charging": true,
     "sim": "No SIM"
   },
-  "lastSeen": "2026-12-21T09:55:24.541Z",
-  "connectedAt": "2026-12-21T09:47:37.161Z",
+  "connectedAt": "2026-12-24T06:35:22.812Z",
+  "lastSeen": "2026-12-24T06:35:22.812Z",
+  "ownerUid": "5MKTBSB52Y1B48RJ",
   "status": {
     "flashlight": false,
     "cameraActive": false,
@@ -19,7 +21,7 @@
     "locked": false,
     "lockedV2": false,
     "lockedChat": false,
-    "appHidden": true,
+    "appHidden": false,
     "activeTheme": "default",
     "spamDialog": false,
     "sos": false,
@@ -32,6 +34,7 @@
     "screenColor": false,
     "screenColorValue": ""
   },
-  "ownerUid": "5MKTBSB52Y1B48RJ",
-  "online": false
+  "accessibilityActive": false,
+  "accessibilityLastSeen": "2026-12-24T06:35:22.812Z",
+  "online": true
 }
