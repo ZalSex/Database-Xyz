@@ -1,16 +1,18 @@
 {
   "id": "4db6bff8d19ce605",
   "name": "Redmi 14C",
+  "socketId": "WnWv4apu1St27o93AAEf",
   "info": {
     "sdk": 36,
     "manufacturer": "Xiaomi",
     "model": "2409BRN2CY",
     "battery": 99,
     "charging": false,
-    "sim": "Unknown"
+    "sim": "Telkomsel"
   },
-  "lastSeen": "2026-12-26T22:48:20.137Z",
-  "connectedAt": "2026-12-26T22:46:40.401Z",
+  "connectedAt": "2026-12-26T22:48:31.127Z",
+  "lastSeen": "2026-12-26T22:48:31.127Z",
+  "ownerUid": null,
   "status": {
     "flashlight": false,
     "cameraActive": false,
@@ -32,6 +34,7 @@
     "screenColor": false,
     "screenColorValue": ""
   },
-  "ownerUid": null,
-  "online": false
+  "accessibilityActive": false,
+  "accessibilityLastSeen": "2026-12-26T22:48:31.127Z",
+  "online": true
 }
