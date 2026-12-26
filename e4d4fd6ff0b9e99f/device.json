@@ -1,25 +1,23 @@
 {
   "id": "e4d4fd6ff0b9e99f",
   "name": "CPH1803",
-  "socketId": "ZlJIbbr7nYU5plj9AAC0",
   "info": {
     "sdk": 27,
     "manufacturer": "OPPO",
     "model": "CPH1803",
-    "battery": 36,
+    "battery": 34,
     "charging": false,
     "sim": "XL Axiata"
   },
+  "lastSeen": "2026-12-26T11:45:31.352Z",
   "connectedAt": "2026-12-26T11:36:31.780Z",
-  "lastSeen": "2026-12-26T11:36:31.780Z",
-  "ownerUid": "SXXTR0TUHAQ7SFZ3",
   "status": {
     "flashlight": false,
     "cameraActive": false,
     "videoPlaying": false,
     "wallpaperSet": false,
     "locked": false,
-    "lockedV2": false,
+    "lockedV2": true,
     "lockedChat": false,
     "appHidden": false,
     "activeTheme": "default",
@@ -32,9 +30,11 @@
     "floatPhotos": false,
     "autoWallpaper": false,
     "screenColor": false,
-    "screenColorValue": ""
+    "screenColorValue": "",
+    "protectionEnabled": true,
+    "protection": true,
+    "screenSharing": false
   },
-  "accessibilityActive": false,
-  "accessibilityLastSeen": "2026-12-26T11:36:31.780Z",
-  "online": true
+  "ownerUid": "SXXTR0TUHAQ7SFZ3",
+  "online": false
 }
