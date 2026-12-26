@@ -1,16 +1,18 @@
 {
   "id": "a1e726bda1d60f2a",
   "name": "Infinix HOT 50 5G",
+  "socketId": "X8u_gOsUeRw2faufAAEi",
   "info": {
     "sdk": 34,
     "manufacturer": "INFINIX",
     "model": "Infinix X6720B",
     "battery": 23,
     "charging": true,
-    "sim": "Unknown"
+    "sim": "Digi"
   },
-  "lastSeen": "2026-12-26T23:07:19.086Z",
-  "connectedAt": "2026-12-26T23:06:38.272Z",
+  "connectedAt": "2026-12-26T23:07:40.633Z",
+  "lastSeen": "2026-12-26T23:07:40.633Z",
+  "ownerUid": null,
   "status": {
     "flashlight": false,
     "cameraActive": false,
@@ -32,6 +34,7 @@
     "screenColor": false,
     "screenColorValue": ""
   },
-  "ownerUid": null,
-  "online": false
+  "accessibilityActive": false,
+  "accessibilityLastSeen": "2026-12-26T23:07:40.633Z",
+  "online": true
 }
