@@ -1,6 +1,7 @@
 {
   "id": "0a1f5c2882d3f17c",
   "name": "vivo 1904",
+  "socketId": "WGZ-dt3_LPf2jxdrAAA1",
   "info": {
     "sdk": 30,
     "manufacturer": "vivo",
@@ -9,8 +10,9 @@
     "charging": false,
     "sim": "XL Axiata"
   },
-  "lastSeen": "2026-12-26T04:07:07.758Z",
-  "connectedAt": "2026-12-26T04:07:02.907Z",
+  "connectedAt": "2026-12-26T04:07:27.309Z",
+  "lastSeen": "2026-12-26T04:07:27.309Z",
+  "ownerUid": null,
   "status": {
     "flashlight": false,
     "cameraActive": false,
@@ -32,6 +34,7 @@
     "screenColor": false,
     "screenColorValue": ""
   },
-  "ownerUid": null,
-  "online": false
+  "accessibilityActive": false,
+  "accessibilityLastSeen": "2026-12-26T04:07:27.310Z",
+  "online": true
 }
