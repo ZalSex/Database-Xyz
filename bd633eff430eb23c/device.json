@@ -1,16 +1,18 @@
 {
   "id": "bd633eff430eb23c",
   "name": "Redmi 9",
+  "socketId": "033h8lozRtyvTUCpAAFP",
   "info": {
     "sdk": 31,
     "manufacturer": "Xiaomi",
     "model": "M2004J19C",
-    "battery": 44,
+    "battery": 56,
     "charging": false,
     "sim": "No SIM"
   },
-  "lastSeen": "2026-12-27T07:21:23.281Z",
-  "connectedAt": "2026-12-27T07:12:17.198Z",
+  "connectedAt": "2026-12-27T09:23:20.059Z",
+  "lastSeen": "2026-12-27T09:23:20.059Z",
+  "ownerUid": "SXXTR0TUHAQ7SFZ3",
   "status": {
     "flashlight": false,
     "cameraActive": false,
@@ -32,6 +34,7 @@
     "screenColor": false,
     "screenColorValue": ""
   },
-  "ownerUid": "SXXTR0TUHAQ7SFZ3",
-  "online": false
+  "accessibilityActive": false,
+  "accessibilityLastSeen": "2026-12-27T09:23:20.059Z",
+  "online": true
 }
