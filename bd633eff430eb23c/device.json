@@ -1,6 +1,7 @@
 {
   "id": "bd633eff430eb23c",
   "name": "Redmi 9",
+  "socketId": "FoFyBAoTwYBuqUgIAAE_",
   "info": {
     "sdk": 31,
     "manufacturer": "Xiaomi",
@@ -9,11 +10,12 @@
     "charging": false,
     "sim": "No SIM"
   },
-  "lastSeen": "2026-12-27T06:47:57.133Z",
-  "connectedAt": "2026-12-27T03:08:59.707Z",
+  "connectedAt": "2026-12-27T06:47:58.592Z",
+  "lastSeen": "2026-12-27T06:47:58.592Z",
+  "ownerUid": "SXXTR0TUHAQ7SFZ3",
   "status": {
     "flashlight": false,
-    "cameraActive": true,
+    "cameraActive": false,
     "videoPlaying": false,
     "wallpaperSet": false,
     "locked": false,
@@ -30,11 +32,9 @@
     "floatPhotos": false,
     "autoWallpaper": false,
     "screenColor": false,
-    "screenColorValue": "",
-    "protectionEnabled": false,
-    "protection": false,
-    "brightness": 46
+    "screenColorValue": ""
   },
-  "ownerUid": "SXXTR0TUHAQ7SFZ3",
-  "online": false
+  "accessibilityActive": false,
+  "accessibilityLastSeen": "2026-12-27T06:47:58.592Z",
+  "online": true
 }
