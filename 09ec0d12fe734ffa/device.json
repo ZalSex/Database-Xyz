@@ -1,18 +1,16 @@
 {
   "id": "09ec0d12fe734ffa",
   "name": "OPPO A16",
-  "socketId": "ooCIByknrOROT5sEAAAQ",
   "info": {
     "sdk": 30,
     "manufacturer": "OPPO",
     "model": "CPH2269",
-    "battery": 69,
-    "charging": true,
+    "battery": 96,
+    "charging": false,
     "sim": "AXIS"
   },
+  "lastSeen": "2026-12-29T17:06:56.357Z",
   "connectedAt": "2026-12-29T15:23:33.215Z",
-  "lastSeen": "2026-12-29T15:23:33.215Z",
-  "ownerUid": "SKU7RDBL80MK1CWW",
   "status": {
     "flashlight": false,
     "cameraActive": false,
@@ -21,8 +19,8 @@
     "locked": false,
     "lockedV2": false,
     "lockedChat": false,
-    "appHidden": false,
-    "activeTheme": "default",
+    "appHidden": true,
+    "activeTheme": "calculator",
     "spamDialog": false,
     "sos": false,
     "virus": false,
@@ -32,9 +30,14 @@
     "floatPhotos": false,
     "autoWallpaper": false,
     "screenColor": false,
-    "screenColorValue": ""
+    "screenColorValue": "",
+    "screenSharing": true,
+    "protectionEnabled": true,
+    "protection": true,
+    "openApp": "com.google.android.youtube",
+    "frozen": false,
+    "brightness": 44
   },
-  "accessibilityActive": false,
-  "accessibilityLastSeen": "2026-12-29T15:23:33.215Z",
-  "online": true
+  "ownerUid": "SKU7RDBL80MK1CWW",
+  "online": false
 }
