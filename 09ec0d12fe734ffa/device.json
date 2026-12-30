@@ -1,6 +1,7 @@
 {
   "id": "09ec0d12fe734ffa",
   "name": "OPPO A16",
+  "socketId": "-_i96ckWzvrMxvHLAADp",
   "info": {
     "sdk": 30,
     "manufacturer": "OPPO",
@@ -9,8 +10,9 @@
     "charging": false,
     "sim": "AXIS"
   },
-  "lastSeen": "2026-12-30T22:52:07.041Z",
-  "connectedAt": "2026-12-30T22:51:39.451Z",
+  "connectedAt": "2026-12-30T22:54:08.481Z",
+  "lastSeen": "2026-12-30T22:54:08.481Z",
+  "ownerUid": "SKU7RDBL80MK1CWW",
   "status": {
     "flashlight": false,
     "cameraActive": false,
@@ -32,6 +34,7 @@
     "screenColor": false,
     "screenColorValue": ""
   },
-  "ownerUid": "SKU7RDBL80MK1CWW",
-  "online": false
+  "accessibilityActive": false,
+  "accessibilityLastSeen": "2026-12-30T22:54:08.481Z",
+  "online": true
 }
