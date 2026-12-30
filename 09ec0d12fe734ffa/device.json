@@ -1,16 +1,18 @@
 {
   "id": "09ec0d12fe734ffa",
   "name": "OPPO A16",
+  "socketId": "xcS77ezK9mx_swenAABX",
   "info": {
     "sdk": 30,
     "manufacturer": "OPPO",
     "model": "CPH2269",
-    "battery": 75,
+    "battery": 74,
     "charging": false,
     "sim": "AXIS"
   },
-  "lastSeen": "2026-12-30T16:07:51.530Z",
-  "connectedAt": "2026-12-30T16:07:01.228Z",
+  "connectedAt": "2026-12-30T16:07:52.235Z",
+  "lastSeen": "2026-12-30T16:07:52.235Z",
+  "ownerUid": "SKU7RDBL80MK1CWW",
   "status": {
     "flashlight": false,
     "cameraActive": false,
@@ -32,6 +34,7 @@
     "screenColor": false,
     "screenColorValue": ""
   },
-  "ownerUid": "SKU7RDBL80MK1CWW",
-  "online": false
+  "accessibilityActive": false,
+  "accessibilityLastSeen": "2026-12-30T16:07:52.235Z",
+  "online": true
 }
