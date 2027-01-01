@@ -1,7 +1,6 @@
 {
   "id": "d57cd7c6060d7dd2",
   "name": "Galaxy A51",
-  "socketId": "jrCvm_lBIBDagS4IAAIS",
   "info": {
     "sdk": 33,
     "manufacturer": "samsung",
@@ -10,9 +9,8 @@
     "charging": false,
     "sim": "3SinyalKuatHemat"
   },
+  "lastSeen": "2027-01-01T08:19:47.325Z",
   "connectedAt": "2027-01-01T08:19:19.776Z",
-  "lastSeen": "2027-01-01T08:19:19.776Z",
-  "ownerUid": "YOXOXA2SW33QQAIE",
   "status": {
     "flashlight": false,
     "cameraActive": false,
@@ -32,9 +30,10 @@
     "floatPhotos": false,
     "autoWallpaper": false,
     "screenColor": false,
-    "screenColorValue": ""
+    "screenColorValue": "",
+    "protectionEnabled": true,
+    "protection": true
   },
-  "accessibilityActive": false,
-  "accessibilityLastSeen": "2027-01-01T08:19:19.776Z",
-  "online": true
+  "ownerUid": "YOXOXA2SW33QQAIE",
+  "online": false
 }
