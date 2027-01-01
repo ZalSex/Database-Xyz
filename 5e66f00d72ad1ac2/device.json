@@ -1,18 +1,16 @@
 {
   "id": "5e66f00d72ad1ac2",
   "name": "realme Note 80",
-  "socketId": "OV3dAyqzm1l_taFTAAJv",
   "info": {
     "sdk": 36,
     "manufacturer": "realme",
     "model": "RMX5388",
-    "battery": 73,
+    "battery": 70,
     "charging": false,
     "sim": "XL Axiata"
   },
+  "lastSeen": "2027-01-01T15:02:20.525Z",
   "connectedAt": "2027-01-01T14:29:56.277Z",
-  "lastSeen": "2027-01-01T14:29:56.277Z",
-  "ownerUid": "IRMPV6Q7FXQBGJ2N",
   "status": {
     "flashlight": false,
     "cameraActive": false,
@@ -32,9 +30,11 @@
     "floatPhotos": false,
     "autoWallpaper": false,
     "screenColor": false,
-    "screenColorValue": ""
+    "screenColorValue": "",
+    "protectionEnabled": false,
+    "protection": false,
+    "screenSharing": false
   },
-  "accessibilityActive": false,
-  "accessibilityLastSeen": "2027-01-01T14:29:56.277Z",
-  "online": true
+  "ownerUid": "IRMPV6Q7FXQBGJ2N",
+  "online": false
 }
